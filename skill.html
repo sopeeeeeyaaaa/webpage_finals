@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills — Sofia Bianca Rivera</title>
+<link rel="stylesheet" href="style.css">
+<style>
+</style>
+</head>
+<body>
+
+<!-- Radio inputs must be placed before nav/tabs/grid so CSS general sibling (~) selectors work -->
+<input type="radio" class="tab-radio" id="tab-all"       name="skill-tab" checked>
+<input type="radio" class="tab-radio" id="tab-personal"  name="skill-tab">
+<input type="radio" class="tab-radio" id="tab-technical" name="skill-tab">
+<input type="radio" class="tab-radio" id="tab-creative"  name="skill-tab">
+
+<nav class="nav-btn">
+  <div class="container">Sofia Bianca Rivera</div>
+  <input type="checkbox" id="toggle" class="menu-toggle">
+  <label for="toggle" class="hamburger">
+    <span></span><span></span><span></span>
+  </label>
+  <div class="menu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="skill.html">Skills</a>
+    <a href="gallery.html">Gallery</a><a href="bucket.html">Bucket List</a>
+    <a href="tree.html">Family</a><a href="achievements.html">Achievements</a>
+    <a href="hobbies.html">Hobbies</a><a href="favorites.html">Favorites</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<div class="skills-hero">
+  <p class="skills-eyebrow">What I Bring</p>
+  <h1 class="skills-headline">My Skills &amp;<br><em>Competencies</em></h1>
+  <p class="skills-subtext">A snapshot of the abilities I've built through school, work, and everyday life. Click a category below to filter.</p>
+</div>
+
+<!-- Tab labels — clicking these checks the matching radio input -->
+<div class="skills-tabs">
+  <label for="tab-all"       class="tab-btn">All Skills</label>
+  <label for="tab-personal"  class="tab-btn">Personal</label>
+  <label for="tab-technical" class="tab-btn">Technical</label>
+  <label for="tab-creative"  class="tab-btn">Creative</label>
+</div>
+
+<!-- Skills Grid -->
+<div class="skills-grid">
+
+  <!-- PERSONAL -->
+  <div class="skill-card" data-cat="personal">
+    <div class="skill-icon">💬</div>
+    <div class="skill-name">Communication</div>
+    <div class="skill-desc">Expressing ideas clearly and listening actively in any situation.</div>
+  </div>
+  <div class="skill-card" data-cat="personal">
+    <div class="skill-icon">⏱️</div>
+    <div class="skill-name">Time Management</div>
+    <div class="skill-desc">Juggling school, work, and personal life without dropping the ball.</div>
+  </div>
+  <div class="skill-card" data-cat="personal">
+    <div class="skill-icon">🤝</div>
+    <div class="skill-name">Teamwork</div>
+    <div class="skill-desc">Collaborating with others and lifting the team toward shared goals.</div>
+  </div>
+  <div class="skill-card" data-cat="personal">
+    <div class="skill-icon">🧩</div>
+    <div class="skill-name">Problem Solving</div>
+    <div class="skill-desc">Breaking down complex challenges into clear, actionable steps.</div>
+  </div>
+  <div class="skill-card" data-cat="personal">
+    <div class="skill-icon">🌱</div>
+    <div class="skill-name">Adaptability</div>
+    <div class="skill-desc">Staying composed and effective when plans change or pressure rises.</div>
+  </div>
+  <div class="skill-card" data-cat="personal">
+    <div class="skill-icon">🌟</div>
+    <div class="skill-name">Leadership</div>
+    <div class="skill-desc">Guiding others with empathy and motivating them to do their best.</div>
+  </div>
+  <div class="skill-card" data-cat="personal">
+    <div class="skill-icon">🔥</div>
+    <div class="skill-name">Resilience</div>
+    <div class="skill-desc">Bouncing back from setbacks and keeping a positive outlook.</div>
+  </div>
+
+  <!-- TECHNICAL -->
+  <div class="skill-card" data-cat="technical">
+    <div class="skill-icon">📊</div>
+    <div class="skill-name">Microsoft Office</div>
+    <div class="skill-desc">Proficient in Word, Excel, and PowerPoint for school and work tasks.</div>
+  </div>
+  <div class="skill-card" data-cat="technical">
+    <div class="skill-icon">💻</div>
+    <div class="skill-name">HTML &amp; CSS</div>
+    <div class="skill-desc">Building and styling basic web pages — like this portfolio!</div>
+  </div>
+  <div class="skill-card" data-cat="technical">
+    <div class="skill-icon">⌨️</div>
+    <div class="skill-name">Data Entry</div>
+    <div class="skill-desc">Accurate and efficient data encoding for office and admin tasks.</div>
+  </div>
+  <div class="skill-card" data-cat="technical">
+    <div class="skill-icon">🔍</div>
+    <div class="skill-name">Research Skills</div>
+    <div class="skill-desc">Finding reliable sources and synthesizing information effectively.</div>
+  </div>
+
+  <!-- CREATIVE -->
+  <div class="skill-card" data-cat="creative">
+    <div class="skill-icon">📷</div>
+    <div class="skill-name">Photography</div>
+    <div class="skill-desc">Capturing genuine moments and telling stories through images.</div>
+  </div>
+  <div class="skill-card" data-cat="creative">
+    <div class="skill-icon">🎨</div>
+    <div class="skill-name">Graphic Design</div>
+    <div class="skill-desc">Creating simple layouts and visuals for school projects and posts.</div>
+  </div>
+  <div class="skill-card" data-cat="creative">
+    <div class="skill-icon">📖</div>
+    <div class="skill-name">Storytelling</div>
+    <div class="skill-desc">Weaving personal experiences into compelling narratives.</div>
+  </div>
+  <div class="skill-card" data-cat="creative">
+    <div class="skill-icon">💃</div>
+    <div class="skill-name">Dancing</div>
+    <div class="skill-desc">Moving with rhythm and expression — a lifelong creative outlet.</div>
+  </div>
+
+</div>
+
+</body>
+</html>
